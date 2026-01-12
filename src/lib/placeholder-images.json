@@ -1,3 +1,28 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "hero-background",
+      "description": "Abstract geometric background for the hero section",
+      "imageUrl": "https://images.unsplash.com/photo-1476445704028-a36e0c798192?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxhYnN0cmFjdCUyMGdlb21ldHJpY3xlbnwwfHx8fDE3NjgyMTgwMDZ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "abstract geometric"
+    },
+    {
+      "id": "focused-work",
+      "description": "A person focused on their work on a laptop",
+      "imageUrl": "https://images.unsplash.com/photo-1758876202983-c36dd5019142?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxmb2N1c2VkJTIwd29ya3xlbnwwfHx8fDE3NjgyMjgzNTR8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "focused work"
+    },
+    {
+      "id": "code-collaboration",
+      "description": "Two people collaborating over code on a screen",
+      "imageUrl": "https://images.unsplash.com/photo-1598978028953-799807c097b5?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8Y29kZSUyMGNvbGxhYm9yYXRpb258ZW58MHx8fHwxNzY4MjI4MzU0fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "code collaboration"
+    },
+    {
+      "id": "business-strategy",
+      "description": "A whiteboard with business strategy diagrams",
+      "imageUrl": "https://images.unsplash.com/photo-1532619675605-1ede6c2ed2b0?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxidXNpbmVzcyUyMHN0cmF0ZWd5fGVufDB8fHx8MTc2ODIxNzc0MXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "business strategy"
+    }
+  ]
 }
